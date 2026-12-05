@@ -1,4 +1,5 @@
 from datetime import date
+from time import sleep
 datezero = date(2026, 8, 22)
 currentdate = date.today()
 day = 0
@@ -79,6 +80,34 @@ if answer == "1":
     calculatedays()
 
 
+    ventrayear =  "000" + str(year)
+    month += 1
+    ventraday = day + 1
+    ventramonth()
+    print("")
+    print(ventraday, ventramonth, ventrayear)
+    print("")
+    input("Done :DDDD")
+    
+if answer =="2":
+    print("- pls type in a date with the format DD/MM/YYYY")
+    customday = int(input("- day (DD)  :"))
+    if customday > 31:
+        print("- bruh")
+        customday = int(input("- day (DD) :"))
+    custommonth = int(input ("- month (MM)  :"))
+    if custommonth > 12:
+         print("- bruh")
+         custommonth = int(input ("- month (MM)  :"))
+    customyear = int(input("- year (YYYY)  :"))
+    customdate = date(customyear,              custommonth, customday)
+    print(customdate)
+    currentdate = customdate
+    calculateyear()
+    sleep(0.5)
+    calculatemonth()
+    sleep(0.5)
+    calculatedays()
     ventrayear =  "000" + str(year)
     month += 1
     ventraday = day + 1
